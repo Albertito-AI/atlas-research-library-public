@@ -88,8 +88,8 @@
     },
     {
       "path": ".github/workflows/native-validation.yml",
-      "size": 889,
-      "sha256": "3b1de1da1b1e8ddb822fa6f8332d023b36655d985425482c19ee487aa2de3fee"
+      "size": 1037,
+      "sha256": "d7bdfb4e936a9c0b32f3cabe267e8f0a859a14c5ca5a27e599b66a106edf1dd7"
     },
     {
       "path": ".gitignore",
