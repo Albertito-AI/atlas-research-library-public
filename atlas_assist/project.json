@@ -1,0 +1,10 @@
+{
+  "project": "atlas-research-library-public",
+  "sources": [
+    "README.md",
+    "docs/METHODS.md",
+    "RIGHTS.md",
+    "VALIDATION.md"
+  ],
+  "sample_query": "catalogue evidence"
+}

@@ -170,6 +170,36 @@
       "path": "tests/test_manifest.py",
       "size": 4813,
       "sha256": "2f488445e7e8a1cd910ff3861aed9a2853dc83c6353b55ba24a051a2b6207612"
+    },
+    {
+      "path": "atlas_assist/README.md",
+      "sha256": "69f03542824762d7a9d8041fee8e8906fa140fa17fb7231b953c895b1f6a1602",
+      "size": 2944
+    },
+    {
+      "path": "atlas_assist/assist.py",
+      "sha256": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
+      "size": 12309
+    },
+    {
+      "path": "atlas_assist/check_assist.py",
+      "sha256": "0d8ba785cfdc3d791b2749d852ba01dc876f9c83468e8939f7d3d3048e87053d",
+      "size": 5379
+    },
+    {
+      "path": "atlas_assist/check_domain.py",
+      "sha256": "7f04ce32e6fdaec554f784200e482dceb7bf50908877df45062dcd39b46b9974",
+      "size": 1144
+    },
+    {
+      "path": "atlas_assist/domain.py",
+      "sha256": "4a14e91c9543905d58f0f1cf9252368e4b35ab6e33ec03a64c15edb60f76da08",
+      "size": 2835
+    },
+    {
+      "path": "atlas_assist/project.json",
+      "sha256": "f322425362a50e8288d4e551adeb1ca9b4cfa2a5c925aba4825fd7133588709d",
+      "size": 186
     }
   ],
   "publication_repository": "https://github.com/Albertito-AI/atlas-research-library-public"
