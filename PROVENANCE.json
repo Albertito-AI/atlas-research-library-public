@@ -173,18 +173,18 @@
     },
     {
       "path": "atlas_assist/README.md",
-      "sha256": "69f03542824762d7a9d8041fee8e8906fa140fa17fb7231b953c895b1f6a1602",
-      "size": 2944
+      "sha256": "eacbbb2d1df422ad9f2babdaa572401a2b8930a0f10c4c086445f9d3e1d5c812",
+      "size": 3008
     },
     {
       "path": "atlas_assist/assist.py",
-      "sha256": "ff3accb184367dcb37a60f56ff0feefc1b165323dc1e85c2cec6121b129df5d4",
-      "size": 12309
+      "sha256": "a32d1d7832645281f10612241bccf7db7fdeaa14a33ec63a2dd93589abbfe02d",
+      "size": 13862
     },
     {
       "path": "atlas_assist/check_assist.py",
-      "sha256": "0d8ba785cfdc3d791b2749d852ba01dc876f9c83468e8939f7d3d3048e87053d",
-      "size": 5379
+      "sha256": "6a0c58494e5a25dd927e3859657932d799ab0b51694ab5a1d57900adee52fb14",
+      "size": 6960
     },
     {
       "path": "atlas_assist/check_domain.py",
