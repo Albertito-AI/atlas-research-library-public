@@ -58,6 +58,16 @@ The version DOI identifies the public methods edition released on 13 November 20
 
 Validation establishes conformity with the implemented checks. It does not prove the truth of a research claim, authenticate an author, assess scholarly quality, confirm a reader's access, or determine whether copying is legally permitted. [VALIDATION.md](VALIDATION.md) records the checks performed for this edition. Preservation here means retaining identifiable files and their provenance; long-term institutional preservation depends on the repository where the release is deposited.
 
+## ESG law and governance research exercise
+
+A researcher finds a reference to stakeholder engagement in paragraph 3.6 of a Singapore reporting guide. A later reader finds the passage in paragraph 3.5. Is the original citation wrong?
+
+Start with the [Singapore and Thailand disclosure dataset](https://github.com/Albertito-AI/sg-th-disclosure-data). In the evidence table, follow `sg-stakeholders-2023` and `sg-stakeholders-2025` to their respective source versions. Describe each version separately. Record the reporting year, paragraph, publisher and the precise words that support the observation. Preserve the first pinpoint even if the later guide renumbers the passage.
+
+Repeat the exercise with `th-stakeholders-2025`. Distinguish the clause in the Thai form from the source that establishes when the successor form applies. Mark your translation and record who checked it. Leave uninspected links at reference level.
+
+[Albert Tan Sin Hon’s research guide](https://alberttansinhon.com/asean-esg-law/) connects these sources to questions about board responsibility and enforcement.
+
 ## Sport governance teaching application
 
 Use the public evidence schema to catalogue a tribunal decision, a regulator’s order and a sponsor statement with dates and distinct evidentiary weight. [Exercise and records](https://github.com/Albertito-AI/sport-governance-and-administration/blob/main/cases/README.md) · [Albert Tan’s book and teaching companion](https://alberttansinhon.com/sport-governance/).
