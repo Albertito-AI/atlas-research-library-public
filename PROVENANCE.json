@@ -178,13 +178,13 @@
     },
     {
       "path": "atlas_assist/assist.py",
-      "sha256": "a32d1d7832645281f10612241bccf7db7fdeaa14a33ec63a2dd93589abbfe02d",
-      "size": 13862
+      "sha256": "0397c6993d09d49bd19b6b5b0ccb12258dc9cf716b58332370d9d8306764c908",
+      "size": 22113
     },
     {
       "path": "atlas_assist/check_assist.py",
-      "sha256": "6a0c58494e5a25dd927e3859657932d799ab0b51694ab5a1d57900adee52fb14",
-      "size": 6960
+      "sha256": "97d470fbd3ab4d0cca260e9b4d66a2b289768d2d39fdafb860ccccdfdc995043",
+      "size": 15256
     },
     {
       "path": "atlas_assist/check_domain.py",
