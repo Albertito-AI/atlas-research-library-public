@@ -200,6 +200,11 @@
       "path": "atlas_assist/project.json",
       "sha256": "f322425362a50e8288d4e551adeb1ca9b4cfa2a5c925aba4825fd7133588709d",
       "size": 186
+    },
+    {
+      "path": "LEARNING.md",
+      "sha256": "1c3f8a2438074a61bd8c56c614b8750902e870957f940d8218725d223d5a03b0",
+      "size": 2849
     }
   ],
   "publication_repository": "https://github.com/Albertito-AI/atlas-research-library-public"
